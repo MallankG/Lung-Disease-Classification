@@ -1,0 +1,18 @@
+# Datasets (download separately, see README)
+Chest_X-Ray_Image/
+Data/
+Dataset-1/
+Dataset-2/
+
+# Training outputs (checkpoints, plots, metrics)
+results-1/
+results-2/
+*.pt
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
