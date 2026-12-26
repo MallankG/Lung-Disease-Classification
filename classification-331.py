@@ -1,14 +1,11 @@
 import os
-import numpy as np
 import torch
 import torch.nn as nn
 import torch.optim as optim
-from torch.utils.data import DataLoader
 from torchvision import datasets, transforms
 import timm
 from efficientnet_pytorch import EfficientNet
 import matplotlib.pyplot as plt
-import seaborn as sns
 from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, recall_score, f1_score, ConfusionMatrixDisplay
 from tqdm import tqdm
 import pandas as pd
